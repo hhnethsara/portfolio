@@ -1,70 +1,170 @@
-# HHNV Induwara — Portfolio (HTML · CSS · JavaScript)
+# Nethsara Vimukthi Induwara — Personal Portfolio
 
-A plain HTML/CSS/JS version of my portfolio — no build step, no frameworks.
-It runs directly on **GitHub Pages**.
+<p align="center">
+  <strong>Java Backend Developer | Full-Stack Developer | Educator | Taekwondo Practitioner</strong>
+</p>
 
+<p align="center">
+  <a href="https://hhnethsara.github.io/portfolio/">View Live Portfolio</a> •
+  <a href="https://www.linkedin.com/in/hhnethsara">LinkedIn</a> •
+  <a href="https://github.com/hhnethsara">GitHub</a>
+</p>
+
+---
+
+## About
+
+Welcome to my personal portfolio!
+
+I'm **H. H. Nethsara Vimukthi Induwara**, a Computer Science undergraduate at NSBM Green University, Sri Lanka, specializing in Java backend development and full-stack application development.
+
+Beyond software development, I'm passionate about education, community service, leadership, and Taekwondo.
+
+This portfolio brings together my technical journey, academic background, software projects, teaching experience, leadership activities, and personal interests.
+
+## Portfolio Preview
+
+**Live Website:** [hhnethsara.github.io/portfolio](https://hhnethsara.github.io/portfolio/)
+
+The portfolio features a responsive dark-themed design with red and blue accent colors.
+
+## Built With
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and content |
+| CSS3 | Styling, layouts and animations |
+| JavaScript | Interactive functionality |
+| Tailwind CSS | Utility-based styling |
+| Google Fonts | Inter and Poppins typography |
+| Git & GitHub | Version control and hosting |
+| GitHub Pages | Website deployment |
+
+**Note:** The website is implemented using static HTML, CSS and JavaScript without a frontend framework or runtime build requirement.
+
+## Features
+
+- **Responsive Design** – Adaptable layout for desktop, tablet and mobile devices.
+- **Dark Theme** – Modern dark interface with red and blue visual accents.
+- **Interactive Navigation** – Sticky navigation, mobile menu and active section indicators.
+- **Scroll Animations** – Reveal animations as sections enter the viewport.
+- **Technical Skills** – Organized overview of programming languages, frameworks, databases and development tools.
+- **Project Showcase** – Featured software projects with their problems, solutions and technologies.
+- **Teaching & Education** – Academic and educational activities, including mathematics teaching.
+- **Leadership & Community** – University leadership roles and volunteer activities.
+- **Taekwondo Journey** – Personal development, discipline and achievements through Taekwondo.
+- **Interactive Gallery** – Filterable image gallery with a photo lightbox.
+- **Contact Form** – Client-side validation with email application integration.
+
+## Portfolio Sections
+
+| Section | Description |
+|---|---|
+| Home | Introduction and professional identity |
+| About | Developer, educator, leader and Taekwondo practitioner |
+| Education | Academic qualifications and certifications |
+| Technical Skills | Programming languages, frameworks, databases and tools |
+| Projects | Software development projects and technical contributions |
+| Teaching | Mathematics tutoring and educational activities |
+| Community Service | Volunteer educational activities |
+| Leadership | University club and organizational responsibilities |
+| Taekwondo | Training journey, values and achievements |
+| Gallery | Personal and extracurricular moments |
+| Contact | Contact information and collaboration opportunities |
+
+## Repository Structure
+
+```text
+portfolio/
+│
+├── index.html
+│
+├── css/
+│   └── styles.css
+│
+├── js/
+│   └── main.js
+│
+├── assets/
+│   └── images/
+│       ├── profile2.jpg
+│       ├── pharmora.png
+│       └── ...
+│
+└── README.md
 ```
-index.html                    ← all page text and sections
-css/styles.css                ← all styles (dark theme, red/blue accents)
-js/main.js                    ← menu, animations, gallery filter, contact form
-assets/Nethsara_Vimukthi_CV.pdf
-assets/gallery/               ← put gallery photos here
-favicon.svg
-.nojekyll                     ← tells GitHub Pages to serve files as-is
+
+## Run Locally
+
+This is a static website, so no framework installation or package manager is required.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/hhnethsara/portfolio.git
 ```
 
-## Publish on GitHub Pages
+**2. Navigate to the project directory**
 
-1. Put these files in the **root** of the repository `hhnethsara/hh_nethsara`
-   (replace the old React files, or use a fresh repository).
-   ```sh
-   git add -A
-   git commit -m "Static HTML/CSS/JS portfolio"
-   git push origin main
-   ```
-2. On GitHub: **Settings → Pages → Build and deployment**
-   - Source: **Deploy from a branch**
-   - Branch: **main**, folder **/ (root)** → **Save**
-3. After a minute the site is live at
-   **https://hhnethsara.github.io/hh_nethsara/**
-
-To preview locally, just open `index.html` in a browser
-(or run `python3 -m http.server` in this folder and visit http://localhost:8000).
-
-## Editing
-
-### Text
-Open `index.html` and change the text directly. Sections are in page order:
-home, about, education, skills, projects, teaching, community, leadership,
-taekwondo, gallery, contact, footer. Search for `id="projects"` etc.
-
-### Links that still say "coming soon"
-Unfinished links look like this:
-```html
-<a href="#contact" aria-label="... (link coming soon)" title="Link coming soon" aria-disabled="true" class="cursor-not-allowed ...">
+```bash
+cd portfolio
 ```
-Replace with the real link and remove the "coming soon" bits:
-```html
-<a href="https://github.com/hhnethsara/pharmora" target="_blank" rel="noopener noreferrer" aria-label="Pharmora on GitHub" class="...">
+
+**3. Open the website**
+
+You can open `index.html` directly in your browser.
+
+Alternatively, run a local development server:
+
+```bash
+python -m http.server 8000
 ```
-Still to fill in: the three project GitHub links and the Java session video link.
 
-### Gallery photos
-1. Copy the photo into `assets/gallery/` (e.g. `taekwondo-1.jpg`, ideally under 400 KB).
-2. In `index.html`, inside `id="gallery"`, find the card you want and replace the
-   placeholder block `<div role="img" aria-label="... (placeholder)" class="bg-placeholder ...">…</div>` with:
-   ```html
-   <img src="assets/gallery/taekwondo-1.jpg" alt="Describe the photo" loading="lazy" decoding="async"
-        class="h-full w-full object-cover transition-transform duration-500 group-hover/photo:scale-105">
-   ```
-3. Change the caption text under it. Cards with a real photo open in a
-   full-size viewer automatically when clicked.
+Then visit:
 
-Your portrait in the top section works the same way (look for `Your photo`).
+```text
+http://localhost:8000
+```
 
-### Contact email
-The contact form opens the visitor's email app. The address is set at the top of
-`js/main.js` (`CONTACT_EMAIL`).
+## Deployment
 
-### CV
-Replace `assets/Nethsara_Vimukthi_CV.pdf` with a new file of the same name.
+This portfolio is hosted using **GitHub Pages**.
+
+To deploy updates:
+
+```bash
+git add .
+git commit -m "Update portfolio"
+git push origin main
+```
+
+GitHub Pages can be configured under:
+
+`Repository → Settings → Pages`
+
+Select:
+- **Source:** Deploy from a branch
+- **Branch:** main
+- **Folder:** / (root)
+
+Live website: [https://hhnethsara.github.io/portfolio/](https://hhnethsara.github.io/portfolio/)
+
+## Connect With Me
+
+I'm always interested in software development opportunities, learning experiences, educational initiatives and meaningful collaborations.
+
+<p align="center">
+  <a href="mailto:nethsara926@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/hhnethsara">LinkedIn</a> •
+  <a href="https://github.com/hhnethsara">GitHub</a> •
+  <a href="https://www.youtube.com/@Nethsara_Vimukthi">YouTube</a> •
+  <a href="https://hhnethsara.github.io/portfolio/">Portfolio</a>
+</p>
+
+---
+
+<p align="center">
+  <strong>Building Systems. Teaching Minds. Leading Change.</strong>
+  <br>
+  © Nethsara Vimukthi Induwara
+</p>
